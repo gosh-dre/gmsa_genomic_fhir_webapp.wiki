@@ -16,6 +16,7 @@ Demo of simple front end in July
 	- integrate with ontologies and coding systems
 	- set up as a SMART on FHIR app
 	- perform CRUD on the fhir server
+        - deployment in GOSH using ahridia FHIR server
 
 ## stage 2
 
