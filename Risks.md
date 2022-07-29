@@ -1,3 +1,5 @@
+Stage 1 risks:
+
 | this month | last month | weeks on list | risk | risk resolution |
 |---|---|---|---|---|
 | 1 | 1 | 5 | FHIR data model changing | reviewing of new example FHIR bundle and agree the canonical version. Later, create some JSON validators that will specifically check that all required resources and fields are populated. Final option would be to have a gold standard report so that all data sources can ensure consistency of mapping from input form -> FHIR bundle.
@@ -8,7 +10,11 @@
 | 7 | 5 | 15 | released software has low quality | disciplined development practices (version control, review, tests and CI). End user sign off would be useful as well |
 | 8 | 6 | 15 | no visibility on project progress | visible [project board](https://github.com/gosh-dre/gmsa_genomic_fhir_webapp/projects/1), write code in the open and under an open source license |
 
+Stage 2 risks:
 
+| this month | last month | weeks on list | risk | risk resolution |
+|---|---|---|---|---|
+| 1 | - | - | Unclear what we're aiming for | Start stakeholder engagement and requirements gathering ASAP. Ideally multiple interested parties or a single user targetted. Draw up prototype wire frames and try to work through the application steps with stakeholders. 
 
 
 Resolved risks:
