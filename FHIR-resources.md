@@ -9,6 +9,7 @@ A non-exhaustive list of useful fhir resources
 - synthetic data generator <https://github.com/synthetichealth/synthea>
 - [simplifier.net](https://simplifier.net) has multiple examples of FHIR implementation guides e.g. <https://simplifier.net/GenomicsFHIRProfiles/Genomics-DiagnosticReport-1/~details>
 - [lightmyfhir.org](https://lightmyfhir.org/) FHIR blog
+- [hay on fhir](https://fhirblog.com/) FHIR blog
 - [hl7_fhir tag on stack overflow](https://stackoverflow.com/questions/tagged/hl7_fhir)
 
 Tools
