@@ -18,4 +18,4 @@ Tools
 
 Notes
 
-The Aridhia synthetic FHIR server is set up using Azure API for FHIR (v2.3.60) which implements FHIR v4.0.1
+The Aridhia synthetic FHIR server is set up using Azure API for FHIR (v2.3.60) which implements FHIR v4.0.1. This version [does not allow transactional bundles](https://docs.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-faq#whats-the-difference-between-the-fhir-service-in-azure-health-data-services-and-the-open-source-fhir-server)
