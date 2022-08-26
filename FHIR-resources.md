@@ -14,3 +14,8 @@ A non-exhaustive list of useful fhir resources
 Tools
 
 - [SUSHI](https://github.com/FHIR/sushi) and [FSH](https://build.fhir.org/ig/HL7/fhir-shorthand/) domain specific language to define the content of fhir implementation guides and profiles
+
+
+Notes
+
+The Aridhia synthetic FHIR server is set up using Azure API for FHIR (v2.3.60) which implements FHIR v4.0.1
