@@ -2,6 +2,7 @@ A non-exhaustive list of useful fhir resources
 
 - [official FHIR documentation](https://www.hl7.org/fhir/documentation.html)
   - has example implementations for each resource
+- [Chapter 4: Electronic Health Records Data](https://learning.oreilly.com/library/view/hands-on-healthcare-data/9781098112912/ch04.html) has a brief introduction to FHIR
 - [Azure FHIR api documentation](https://docs.microsoft.com/en-us/azure/healthcare-apis/fhir/) - Aridhia has a managed service using Azure FHIR API
 - <https://fhir.nhs.uk/NamingSystem> naming system conventions for NHS FHIR. Currently fairly sparse
 - [Google cloud FHIR howtos](https://cloud.google.com/healthcare-api/docs/how-tos/fhir-resources)
@@ -9,3 +10,7 @@ A non-exhaustive list of useful fhir resources
 - [simplifier.net](https://simplifier.net) has multiple examples of FHIR implementation guides e.g. <https://simplifier.net/GenomicsFHIRProfiles/Genomics-DiagnosticReport-1/~details>
 - [lightmyfhir.org](https://lightmyfhir.org/) FHIR blog
 - [hl7_fhir tag on stack overflow](https://stackoverflow.com/questions/tagged/hl7_fhir)
+
+Tools
+
+- [SUSHI](https://github.com/FHIR/sushi) and [FSH](https://build.fhir.org/ig/HL7/fhir-shorthand/) domain specific language to define the content of fhir implementation guides and profiles
