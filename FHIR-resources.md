@@ -14,8 +14,8 @@ A non-exhaustive list of useful fhir resources
 
 Tools
 
-- [SUSHI](https://github.com/FHIR/sushi) and [FSH](https://build.fhir.org/ig/HL7/fhir-shorthand/) domain specific language to define the content of fhir implementation guides and profiles
-  - [FSH School](https://fshschool.org/docs/) for learning FSH
+- [SUSHI](https://github.com/FHIR/sushi) and [FSH](https://build.fhir.org/ig/HL7/fhir-shorthand/) domain specific language to define the content of fhir implementation guides and profiles (slighltly simplified but custom profiles and validation rules for your data model)
+  - [FSH School](https://fshschool.org/docs/) and [FSH seminar](https://fshschool.org/courses/fsh-seminar/) for learning FSH
 
 
 Notes
