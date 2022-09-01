@@ -15,6 +15,7 @@ A non-exhaustive list of useful fhir resources
 Tools
 
 - [SUSHI](https://github.com/FHIR/sushi) and [FSH](https://build.fhir.org/ig/HL7/fhir-shorthand/) domain specific language to define the content of fhir implementation guides and profiles
+  - [FSH School](https://fshschool.org/docs/) for learning FSH
 
 
 Notes
