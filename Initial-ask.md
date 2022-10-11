@@ -20,4 +20,7 @@ Demo of simple front end in July
 
 ## stage 2
 
-SMART on FHIR application with some level of decision support. Use-case to be decided later
+SMART on FHIR application with some level of decision support.
+
+- List view of all patients with an FH test
+- if a patient is selected and there is only one patient with the family number who has had an FH test, then create a modal pop-up suggesting cascading of testing
