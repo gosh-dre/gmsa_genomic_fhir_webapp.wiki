@@ -4,7 +4,7 @@ Our approach with testing is to have high-level integration tests of the react c
 
 ## [setupTests](https://github.com/gosh-dre/gmsa_genomic_fhir_webapp/blob/main/src/setupTests.ts)
 
-This file can be broken into two parts:
+This is not a test file, but instead configuration of tests. It can be broken into two parts:
 
 The first section is responsible for sending a query to the FHIR API after the API starts, before each test. This is to ensure the API is ready to be interacted with; negating the change of the API not validating data submission for the first test. We haven't been able to resolve exactly why this occurs, but this does fix our CI tests from not responding as we'd expect. 
 
