@@ -8,8 +8,8 @@ This wiki will mostly be used for project management and documentation
 <!--harvest-hours#604-->
 ## Time remaining
 
-89% of time budget used. ~ 10 days of 1xFTE remaining
-<img width="979" alt="image" src="https://user-images.githubusercontent.com/8124189/198554869-a3a9e9e9-b3be-4d4b-b83c-482d7931543f.png">
+94% of time budget used. ~ 6 days of 1xFTE remaining. Likely to go slightly over our estimate but we're okay with that
+<img width="484" alt="image" src="https://user-images.githubusercontent.com/8124189/200893839-304e448c-c5f7-4bd3-8d5a-8f24cc702ab4.png">
 
 
 
