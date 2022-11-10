@@ -23,9 +23,9 @@ src
 
 | Component    | Purpose                                                                                          |
 | ------------ | ------------------------------------------------------------------------------------------------ |
-| code_systems | purpose...                                                                                       |
+| code_systems | Functions to interact with interoperability coding systems, and statically defined sets of codes that can be used |
 | components   | Contains React components that are the individual building blocks that form the main application |
-| fhir         | purpose...                                                                                       |
+| fhir         | Functions that interact with the FHIR API resources and endpoints |
 | pages        | Main React parent components that represent pages you can navigate to in the running app         |
 | utils        | Utility files that offer other functionality                                                     |
 
