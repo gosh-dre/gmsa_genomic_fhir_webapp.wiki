@@ -1,5 +1,4 @@
 # Code architecture and design decisions
-# Code architecture and design decisions
 
 This codebase follows a typical structure for a React project. All custom typescript code exists within the `/src` directory and the entry point for the application is `index.tsx` where our main `App` component is rendered.
 
