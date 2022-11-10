@@ -1,16 +1,22 @@
 This wiki will mostly be used for project management and documentation
 
+# GMSA FHIR Project
 
-- [Current risks](Risks): Tracking of risks across the project to ensure that they are not forgotten
-- [Intial ask](Initial-ask): Understanding of what is required at the start of the project
+This project is part of an overall suite of work to store patient's genomic reports in an interoperatbility standard for healthcare : FHIR. This repo comprises a front end web application to enable input of genomic report information and persisting the data using a hospital FHIR API.
 
+| Developer Documentation                             |
+| --------------------------------------------------- |
+| [Initial ask and project requirements](Initial-ask) |
+| [NPM Packages & Tools Used](Packages):              |
+| [Tracking project risks](Risks):                    |
+| [Coding Decisions & Standards](Standards)           |
+| [Building & Running the App](Running-the-app)       |
 
 <!--harvest-hours#604-->
+
 ## Time remaining
 
 95% of time budget used. ~ 5 days of 1xFTE remaining. Likely to go slightly over our estimate but we're okay with that
 <img width="921" alt="image" src="https://user-images.githubusercontent.com/8124189/200899727-438e0f90-7560-4417-a5c3-8c950f327436.png">
-
-
 
 <!--/harvest-hours#604-->
