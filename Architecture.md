@@ -6,8 +6,6 @@ All custom react typescript code exists within the `/src` directory and the entr
 
 `App.tsx` declares the main routing for the app. This tells the application how and when to render the top-level pages and components. Inspecting the imports declared in `App.tsx` will reveal the overall project structure, components, and sub-components.
 
-A `Layout` component wraps all app routes. This provides a consistent general layout (e.g. navbar and main body elements) and set of styles that persist across the entire application.
-
 ---
 
 ## Core project folder structure
