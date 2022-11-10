@@ -2,7 +2,7 @@ This wiki will mostly be used for project management and documentation
 
 # GMSA FHIR Project
 
-This project is part of an overall suite of work to store patient's genomic reports in an interoperatbility standard for healthcare : FHIR. This repo comprises a front end web application to enable input of genomic report information and persisting the data using a hospital FHIR API.
+This project is part of an overall suite of work to store patient's genomic reports in an interoperatbility standard for healthcare: [FHIR](https://digital.nhs.uk/services/fhir-apis). This repo comprises a front end web application to enable input of genomic report information and persisting the data using a hospital FHIR API.
 
 | Developer Documentation                                                      |
 | ---------------------------------------------------------------------------- |
