@@ -75,13 +75,13 @@ src
 └── utils
 ```
 
-| Component    | Purpose                                                                                           |
-| ------------ | ------------------------------------------------------------------------------------------------- |
-| fhir         | A fhir Authoriser and React context for providing auth status across the entire application       |
-| layout       | Provides a consistent general layout and set of styles that persist across the entire application |
-| reports      | Components for the main form entry page where users input patient data and submit to the fhir api |
-| results-list | Components for the main table page that suggests the necessaity for cascade testing               |
-| UI           | General UI components (buttons, modals, drop-downs etc.)                                          |
+| Component folder | Purpose                                                                                           |
+| ---------------- | ------------------------------------------------------------------------------------------------- |
+| fhir             | A fhir Authoriser and React context for providing auth status across the entire application       |
+| layout           | Provides a consistent general layout and set of styles that persist across the entire application |
+| reports          | Components for the main form entry page where users input patient data and submit to the fhir api |
+| results-list     | Components for the main table page that suggests the necessaity for cascade testing               |
+| UI               | General UI components (buttons, modals, drop-downs etc.)                                          |
 
 ---
 
