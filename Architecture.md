@@ -59,7 +59,7 @@ src
 
 Components are what make up the individual building blocks of each core page. They tell each page what content to render (the structure) and how to render it (the logic).
 
-Each core component folder contains a number of individual component files. This keeps each file lean and gives it a specific purpose.
+Each core component folder contains a number of individual component files. This keeps each file lean and gives each one a specific purpose.
 
 ```
 src
