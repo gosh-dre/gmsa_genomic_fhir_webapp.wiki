@@ -10,7 +10,7 @@ All custom react typescript code exists within the `/src` directory and the entr
 
 ## Core project folder structure
 
-This codebase follows a typical folder structure for a React project. We have a main `pages` folder containing the core files that represent pages you can navigate to in the running app. These main pages are built from individual React component files in the `components` folder. A number of other utility files and folders offer various bits of functionality in support of the main pages and components.
+This codebase follows a typical folder structure for a React project. A main `pages` folder contains the core files that represent pages you can navigate to in the running app. These main pages are built from individual React component files in the `components` folder. A number of other utility files and folders offer various bits of functionality in support of the main pages and components.
 
 ```
 src
