@@ -11,7 +11,7 @@ This project is part of an overall suite of work to store patient's genomic repo
 | [Tracking project risks](Risks)                                              |
 | [Coding Decisions & Standards](Standards)                                    |
 | [Testing decisions](Testing-decisions)                                       |
-| [Building & Running the App](Running-the-app)                                |
+| [Running & Building the App](Running-the-app)                                |
 | [FHIR resources](Fhir-resources)                                             |
 
 <!--harvest-hours#604-->
