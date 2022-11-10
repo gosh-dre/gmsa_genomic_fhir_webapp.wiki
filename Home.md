@@ -7,8 +7,8 @@ This project is part of an overall suite of work to store patient's genomic repo
 | Developer Documentation                             |
 | --------------------------------------------------- |
 | [Initial ask and project requirements](Initial-ask) |
-| [NPM Packages & Tools Used](Packages):              |
-| [Tracking project risks](Risks):                    |
+| [NPM Packages & Tools Used](Packages)               |
+| [Tracking project risks](Risks)                     |
 | [Coding Decisions & Standards](Standards)           |
 | [Building & Running the App](Running-the-app)       |
 
