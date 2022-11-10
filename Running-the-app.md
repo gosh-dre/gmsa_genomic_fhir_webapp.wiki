@@ -1,3 +1,5 @@
+Inside the project root folder, you can run various terminal commands:
+
 ### Installing dependencies
 
 `npm install` Installs npm packages specified in package.json
