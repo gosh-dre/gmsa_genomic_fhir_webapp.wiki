@@ -4,13 +4,13 @@ This wiki will mostly be used for project management and documentation
 
 This project is part of an overall suite of work to store patient's genomic reports in an interoperatbility standard for healthcare : FHIR. This repo comprises a front end web application to enable input of genomic report information and persisting the data using a hospital FHIR API.
 
-| Developer Documentation                             |
-| --------------------------------------------------- |
-| [Initial ask and project requirements](Initial-ask) |
-| [NPM Packages & Tools Used](Packages)               |
-| [Tracking project risks](Risks)                     |
-| [Coding Decisions & Standards](Standards)           |
-| [Building & Running the App](Running-the-app)       |
+| Developer Documentation                                                      |
+| ---------------------------------------------------------------------------- |
+| [Initial ask and project requirements](Initial-ask-and-project-requirements) |
+| [NPM Packages & Tools Used](Packages)                                        |
+| [Tracking project risks](Risks)                                              |
+| [Coding Decisions & Standards](Standards)                                    |
+| [Building & Running the App](Running-the-app)                                |
 
 <!--harvest-hours#604-->
 
