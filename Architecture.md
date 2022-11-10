@@ -35,8 +35,6 @@ src
 
 Pages you can navigate to in the running app exist as React files within the `/pages` folder. Within each page file you will find the entrypoint for that page rendered as a React component. Inspecting these page components will reveal a number of subcomponents that make up the overall structure and logic of each page.
 
-The core pages that make up the application:
-
 ```
 src
 ├── code_systems
