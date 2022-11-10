@@ -2,9 +2,9 @@
 
 | Package                           | Reason                    |
 | --------------------------------- | ------------------------- |
-| [React frontend framework](react) | Adds SSR and easy routing |
-| [Typescript](typescript)          | Adds types to JavaScript  |
-| [React router dom](react-router)  | Adds routing to frontend  |
+| [React frontend framework][react] | Adds SSR and easy routing |
+| [Typescript][typescript]          | Adds types to JavaScript  |
+| [React router dom][react-router]  | Adds routing to frontend  |
 | [CSS Modules][cssmods]            | Scoped CSS                |
 | [Jest][jest]                      | Testing Library           |
 | [React Testing Library][rtest]    | Component testing         |
