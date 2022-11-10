@@ -10,11 +10,32 @@ A `Layout` component wraps all app routes. This provides a consistent general la
 
 ---
 
-## Core project structure
+## Core project folder structure
 
-### Pages
+This codebase follows a typical folder structure for a React project. We have a main `pages` folder containing the core files that represent pages you can navigate to in the running app. These main pages are built from individual React component files in the `components` folder. A number of other utility files and folders offer various bits of functionality in support of the main pages and components.
 
-This codebase follows a typical structure for a React project. Pages you can navigate to in the running app exist as React files within the `/pages` folder. Within each page file you will find the entrypoint for that page rendered as a React component. Inspecting these page components will reveal a number of subcomponents that make up the overall structure and logic of each page.
+```
+src
+├── code_systems
+├── components
+├── fhir
+├── pages
+└── utils
+```
+
+| Component    | Purpose                                                                                          |
+| ------------ | ------------------------------------------------------------------------------------------------ |
+| code_systems | purpose...                                                                                       |
+| components   | Contains React components that are the individual building blocks that form the main application |
+| fhir         | purpose...                                                                                       |
+| pages        | Main React parent components that represent pages you can navigate to in the running app         |
+| utils        | Utility files that offer other functionality                                                     |
+
+---
+
+## Pages
+
+Pages you can navigate to in the running app exist as React files within the `/pages` folder. Within each page file you will find the entrypoint for that page rendered as a React component. Inspecting these page components will reveal a number of subcomponents that make up the overall structure and logic of each page.
 
 The core pages that make up the application:
 
@@ -36,7 +57,7 @@ src
 
 ---
 
-### Components
+## Components
 
 Components are what make up the individual building blocks of each core page. They tell each page what content to render (the structure) and how to render it (the logic).
 
@@ -61,3 +82,9 @@ src
 | reports      | Components for the main form entry page where users input patient data and submit to the fhir api |
 | results-list | Components for the main table page that suggests the necessaity for cascade testing               |
 | UI           | General UI components (buttons, modals, drop-downs etc.)                                          |
+
+---
+
+### Supporting files and folders
+
+A number of other files and folders are used to provide utility features in support of the core pages and components.
