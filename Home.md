@@ -10,6 +10,7 @@ This project is part of an overall suite of work to store patient's genomic repo
 | [NPM Packages & Tools Used](Packages)                                        |
 | [Tracking project risks](Risks)                                              |
 | [Coding Decisions & Standards](Standards)                                    |
+| [Testing decisions](Testing-decisions)                                       |
 | [Building & Running the App](Running-the-app)                                |
 | [FHIR resources](Fhir-resources)                                             |
 
