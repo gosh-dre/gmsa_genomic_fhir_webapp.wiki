@@ -13,7 +13,7 @@ This is a list of the primary packages used and our reason for using them. For a
 | [Formik][formik]                  | Robust form building                |
 | [Yup][yup]                        | Form validation                     |
 | [@smile-cdr/fhirts][fhirts]       | Provides a set of FHIR classes      |
-| [fhirclient][ghirclient]          | Connects SMART apps to FHIR servers |
+| [fhirclient][fhirclient]          | Connects SMART apps to FHIR servers |
 
 [react]: https://reactjs.org/
 [typescript]: https://www.typescriptlang.org/
