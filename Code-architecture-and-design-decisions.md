@@ -1,4 +1,4 @@
-This page will first describe the overall architecture of the React application. Then we will explain our design decisions for some of the core features of the app.
+This page will first describe the overall architecture of the React application. We will then explain our design decisions for some of the core features of the app.
 
 # 1. Architecture
 
