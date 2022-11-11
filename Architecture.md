@@ -21,13 +21,13 @@ src
 └── utils
 ```
 
-| Component    | Purpose                                                                                          |
-| ------------ | ------------------------------------------------------------------------------------------------ |
+| Component    | Purpose                                                                                                           |
+| ------------ | ----------------------------------------------------------------------------------------------------------------- |
 | code_systems | Functions to interact with interoperability coding systems, and statically defined sets of codes that can be used |
-| components   | Contains React components that are the individual building blocks that form the main application |
-| fhir         | Functions that interact with the FHIR API resources and endpoints |
-| pages        | Main React parent components that represent pages you can navigate to in the running app         |
-| utils        | Utility files that offer other functionality                                                     |
+| components   | Contains React components that are the individual building blocks that form the main application                  |
+| fhir         | Functions that interact with the FHIR API resources and endpoints                                                 |
+| pages        | Main React parent components that represent pages you can navigate to in the running app                          |
+| utils        | Utility files that offer other functionality                                                                      |
 
 ---
 
@@ -51,7 +51,7 @@ src
 | Page          | Purpose                                                                                   |
 | ------------- | ----------------------------------------------------------------------------------------- |
 | NewReport.tsx | Renders the main form component where users enter patient data and submit to the fhir api |
-| Results.tsx   | A table that suggests the necessaity for cascade testing                                  |
+| Results.tsx   | A table that suggests the necessity for cascade testing                                   |
 
 ---
 
@@ -80,7 +80,7 @@ src
 | fhir             | Contains a fhir Authoriser and React context for providing auth status across the entire application |
 | layout           | Provides a consistent general layout and set of styles that persist across the entire application    |
 | reports          | Components for the main form entry page where users input patient data and submit to the fhir api    |
-| results-list     | Components for the main table page that suggests the necessaity for cascade testing                  |
+| results-list     | Components for the main table page that suggests the necessity for cascade testing                   |
 | UI               | General UI components (buttons, modals, drop-downs etc.)                                             |
 
 ---
