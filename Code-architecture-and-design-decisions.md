@@ -105,7 +105,7 @@ You will notice that our app authenticates users automatically when they navigat
 
 ## Form building and data validation
 
-One of the primary aspects of this application is to allow clinicians to enter data into a form and submit that data via the FHIR api. As such, the app makes heavy use of forms and form data validation. We use the [Formik](https://formik.org/) library for building the form itself which integrates nicely with React. We also use [Yup](https://github.com/jquense/yup) which provides robust schema validation for data entered into the form.
+One of the primary aspects of this application is to allow clinicians to enter data into a form and submit that data via the FHIR server api. As such, the app makes heavy use of forms and form data validation. We use the [Formik](https://formik.org/) library for building the form itself which integrates nicely with React. We also use [Yup](https://github.com/jquense/yup) which provides robust schema validation for data entered into the form.
 
 The use of Formik and Yup has two primary benefits:
 
