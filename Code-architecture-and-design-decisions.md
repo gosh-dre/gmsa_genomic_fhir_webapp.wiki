@@ -111,3 +111,17 @@ The use of Formik and Yup has two primary benefits:
 
 1. Better user experience (i.e. form feedback on data entry errors etc.)
 2. Robust data validation prevents incorrect data being submitted to FHIR
+
+## Non-optimal solutions
+
+Given limited time and the prototype nature of the app, a few design decisions were implemented that may not be completely optimal. You may wish to review these features for possible future improvements.
+
+### Hardcoded variables
+
+The form currently allows you to select a lab from a drop-down list in order to pre-populate some form fields. The list of labs is currently hardcoded into the application. A better solution may be to dynamically fetch this information using an appropriate source.
+
+### Dynamically querying genes
+
+In the `Variant` stage of the form, the user can enter data into the `Search for genes symbols` to make a dynamic search based on the user input. The results of the input then allow the user to select an appropriate `Gene Symbol` in the next form field drop-down list.
+
+For now, entering data into the search form field fires a request on every keystroke. Future implementations may wish to use debouncing to make api network requests less frequent.
