@@ -7,11 +7,10 @@ This project is part of an overall suite of work to store patient's genomic repo
 | Developer Documentation                                                          |
 | -------------------------------------------------------------------------------- |
 | [Initial ask and project requirements](Initial-ask-and-project-requirements)     |
-| [NPM Packages & Tools Used](Packages)                                            |
 | [Tracking project risks](Risks)                                                  |
 | [Code architecture and design decisions](Code-architecture-and-design-decisions) |
+| [NPM Packages & Tools Used](Packages)                                            |
 | [Testing decisions](Testing-decisions)                                           |
-| [Running & Building the App](Running-the-app)                                    |
 | [FHIR resources](Fhir-resources)                                                 |
 
 <!--harvest-hours#604-->
