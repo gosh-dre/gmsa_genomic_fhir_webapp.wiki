@@ -1,4 +1,6 @@
-# React code architecture & design decisions
+This page will first describe the overall architecture of the React application. Then we will explain our design decisions for some of the core features of the app.
+
+# 1. Architecture
 
 ## Code entrypoint
 
@@ -85,6 +87,4 @@ src
 
 ---
 
-### Supporting files and folders
-
-A number of other files and folders are used to provide utility features in support of the core pages and components.
+# 2. Design decisions
