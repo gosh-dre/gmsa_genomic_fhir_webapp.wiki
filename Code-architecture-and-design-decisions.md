@@ -124,4 +124,4 @@ The form currently allows you to select a lab from a drop-down list in order to 
 
 In the `Variant` stage of the form, the user can enter data into the `Search for genes symbols` field to make a dynamic search based on the user input. The results of the input then allow the user to select an appropriate `Gene Symbol` in the next form field drop-down list.
 
-For now, entering data into the search form field fires a request on every keystroke. Future implementations may wish to use debouncing to make api network requests less frequent.
+For now, entering data into the search form field fires a network request on every keystroke. Future implementations may wish to use debouncing to make api network requests less frequent.
