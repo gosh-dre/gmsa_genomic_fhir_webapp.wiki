@@ -88,3 +88,26 @@ src
 ---
 
 # 2. Design decisions
+
+This section documents a number of decisions that were made when designing and architecting the application.
+
+## FHIR dev server
+
+This project uses a local development implementation of a FHIR server to allow us to run queries during development work. We use a dockerised version of the open source FHIR server project [HAPI-FHIR](https://hub.docker.com/r/hapiproject/hapi). This provides a full development FHIR server that runs locally on your machine for testing purposes. Instructions for how to spin up the development server can be found in the main project repo [README.md](https://github.com/gosh-dre/gmsa_genomic_fhir_webapp/blob/main/README.md).
+
+## FHIR auth flow
+
+In order to interact with the FHIR server it is necessary that you are authenticated. Authentication is provided here via a JavaScript client for FHIR: [fhirclient](https://github.com/smart-on-fhir/client-js). This client exposes methods for both authentication and making queries against the FHIR server, for example fetching patient data.
+
+Our web app uses [this](https://codesandbox.io/s/fhir-client-react-react-router-context-0q3n8?file=/src/components/FhirClientProvider.js) auth flow example as inspiration for authenticating users and exposing the FHIR client instance to the app via React Context. The example has been slightly altered for our implementation, but the concept is still the same.
+
+You will notice that our app authenticates users automatically when they navigate to the root `/` of the app. This is convenient for development purposes, but in a production app users would be navigated to a separate login page and redirected back to the app.
+
+## Form building and data validation
+
+One of the primary aspects of this application is to allow clinicians to enter data into a form and submit that data via the FHIR api. As such, the app makes heavy use of forms and form data validation. We use the [Formik](https://formik.org/) library for building the form itself which integrates nicely with React. We also use [Yup](https://github.com/jquense/yup) which provides robust schema validation for data entered into the form.
+
+The use of Formik and Yup has two primary benefits:
+
+1. Better user experience (i.e. form feedback on data entry errors etc.)
+2. Robust data validation prevents incorrect data being submitted to FHIR
