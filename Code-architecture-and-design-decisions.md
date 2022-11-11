@@ -101,7 +101,7 @@ In order to interact with the FHIR server it is necessary that you are authentic
 
 Our web app uses [this](https://codesandbox.io/s/fhir-client-react-react-router-context-0q3n8?file=/src/components/FhirClientProvider.js) auth flow example as inspiration for authenticating users and exposing the FHIR client instance to the app via React Context. The example has been slightly altered for our implementation, but the concept is still the same.
 
-You will notice that our app authenticates users automatically when they navigate to the root `/` of the app. This is convenient for development purposes, but in a production app users would be navigated to a separate login page and redirected back to the app.
+You will notice that our app authenticates users automatically when they navigate to the root `/` of the app. This is convenient for development purposes, but in a production app users would be navigated to a separate login page and redirected back to the app when authentication has been completed.
 
 ## Form building and data validation
 
