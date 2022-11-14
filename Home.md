@@ -17,7 +17,7 @@ This project is part of an overall suite of work to store patient's genomic repo
 
 ## Time remaining
 
-95% of time budget used. ~ 5 days of 1xFTE remaining. Likely to go slightly over our estimate but we're okay with that
-<img width="921" alt="image" src="https://user-images.githubusercontent.com/8124189/200899727-438e0f90-7560-4417-a5c3-8c950f327436.png">
+100% of time budget used. We can finish within reasonable limits of over-spending of our time
+![image](https://user-images.githubusercontent.com/8124189/201694727-3bee86d4-62cb-4f52-a78a-1f482d26a6e3.png)
 
 <!--/harvest-hours#604-->
