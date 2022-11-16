@@ -1,6 +1,6 @@
 This page will first describe the overall architecture of the React application. We will then explain our design decisions for some of the core features of the app.
 
-# 1. Architecture
+# Architecture
 
 ## Code entrypoint
 
@@ -87,7 +87,7 @@ src
 
 ---
 
-# 2. Design decisions
+# Design decisions
 
 This section documents a number of decisions that were made when designing and architecting the application.
 
