@@ -4,7 +4,7 @@ This wiki will mostly be used for project management and documentation
 
 This project is part of an overall suite of work to store patient's genomic reports in an interoperatbility standard for healthcare: [FHIR](https://digital.nhs.uk/services/fhir-apis). This repo comprises a front end web application to enable input of genomic report information and persisting the data using a hospital FHIR API.
 
-FSH definition of FHIR implementation guides and example data is located in [gmsa_genomic_fhir_webapp/SUSHI/GMSA_genomics_reporting](https://github.com/gosh-dre/gmsa_genomic_fhir_webapp/tree/main/SUSHI/GMSA_genomics_reporting).
+FSH definition of FHIR implementation guides and example data is located in [gmsa_genomic_fhir_webapp/SUSHI/GMSA_genomics_reporting/input/fsh](https://github.com/gosh-dre/gmsa_genomic_fhir_webapp/tree/main/SUSHI/GMSA_genomics_reporting/input/fsh).
 
 ## Developer Documentation 
 
