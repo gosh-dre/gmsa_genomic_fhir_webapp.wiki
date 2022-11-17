@@ -4,11 +4,10 @@ Our approach with testing is to have high-level integration tests of the react c
 
 ## [setupTests](https://github.com/gosh-dre/gmsa_genomic_fhir_webapp/blob/main/src/setupTests.ts)
 
-This is not a test file, but instead configuration of tests. It can be broken into two parts:
+This is not a test file, but instead configuration of tests. This is where we define our mocks and any test setup that should occur across all tests.
 
-The first section is responsible for sending a query to the FHIR API after the API starts, before each test. This is to ensure the API is ready to be interacted with; negating the change of the API not validating data submission for the first test. We haven't been able to resolve exactly why this occurs, but this does fix our CI tests from not responding as we'd expect. 
+As an example, we have set a global `beforeEach` function used by jest. This resets any mocks (a function which simulates another function/object) and apply a `fetch` mock for urls that would be called during integration testing of the ReportForm. This mock processes the request information and gives a known output for each set of results, so that testing doesn't rely on hitting an external API which may be slow. 
 
-The second section is responsible for setting a global `beforeEach` function. This resets any mocks (a function which simulates another function/object) and apply a `fetch` mock for urls that would be called during integration testing of the ReportForm. This mock processes the request information and gives a known output for each set of results, so that testing doesn't rely on hitting an external API which may be slow. 
 
 ## Tests which may benefit from context
 
@@ -24,7 +23,9 @@ To ensure correct processing of the requests, we first clear the database of any
 
 These tests are aimed at ensuring that we are interacting with the FHIR API correctly during our processing of data. There is a slight duplication of our ReportForm tests, but we've deemed this acceptable as this allows us to more finely control the testing of our API. 
 
-## Sub-dermal tests in [ReportForm](https://github.com/gosh-dre/gmsa_genomic_fhir_webapp/blob/main/src/components/reports)
+## Sub-dermal tests (close to end to end, or integration test)
+
+### [ReportForm](https://github.com/gosh-dre/gmsa_genomic_fhir_webapp/blob/main/src/components/reports)
 
 These tests cover unit and end-to-end functionality, just below the surface of the user's full experience of the application. We have had to render the ReportForm component within a context that also allows for the modal hooks to be rendered, for simplicity of testing, we have made a custom react component to do this, rather than rendering the entire index.html. 
 
@@ -32,4 +33,7 @@ There is a reasonable amount of helper-code required here to carry out the same 
 
 These tests broadly ensure that error modals are correctly rendered when there has been an issue with a resource within a bundle submitted to the FHIR API, and that we can successfully create a bundle that is submitted to the FHIR api for reports (both with variants, and no variants being reported)
 
+### [Result-list](https://github.com/gosh-dre/gmsa_genomic_fhir_webapp/blob/main/src/components/results-list/ResultsDataFetcher.test.tsx)
+
+These tests cover the end-to-end functionality tests for the FH results list. This includes setup of the FHIR server data, and then the expected modal contents based on the data from that report and the number of matching patients with that family number. 
 
